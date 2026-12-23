@@ -1,5 +1,5 @@
 # Employee-Leave-Management-System
-Employee Leave Management system is a web based application used to manage employee leave request easily
+Employee Leave Management system is a web based application used to manage employee leave request easily.
 
 Team Members:
 1. Jadhav Snehal 
@@ -14,5 +14,5 @@ Tools Used:
 5. CSS
 
 Branching Strategy:
-1. Main Branch: Contains the final and stable project code
-2. Feature Branch: specific feature such as employee login, leave application, admin dashboard
+1. Main Branch: Contains the final and stable project code.
+2. Feature Branch: specific feature such as employee login, leave application, admin dashboard.
